@@ -1,0 +1,44 @@
+.EC_header{
+	position: sticky;
+	top: 0;
+	z-index: 10;
+}
+.kochkoch{
+	font-family: "Georgia", serif;
+	font-size:10 px;
+}
+.dlya{
+	background: #beef56;
+	display:flex;
+
+}
+.Sssilki{
+	padding-top: 30px;
+	padding-left: 40px;
+	gap: 13px;
+}
+.Sssilki a{
+	font-family: "Impact", serif;
+	font-size:16 px;
+	color: green;
+	background-color: #beef56;
+	border: 2px solid #eeff55;
+	border-radius: 16px;
+	padding: 6px 9px;
+	text-decoration:none;
+}
+
+.Sssilki a:hover{
+	background-color: ffffff;
+}
+footer{
+	background:#f0f0f0;
+}
+.sssr{
+	color:#000000;
+	text-align:center;
+}
+.onininoni{
+	padding-left:120px;
+	font-family:"Impact",serif;
+}
